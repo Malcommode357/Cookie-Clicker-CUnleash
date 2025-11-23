@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cookie Clicker + CUnleash</title>
+    <link rel="shortcut icon" href="https://orteil.dashnet.org/cookieclicker/img/favicon.ico"/>
+</head>
+
+<body style="margin:0; background:black;">
+
+<!-- Load base Cookie Clicker -->
+<iframe id="gameframe" 
+        src="https://orteil.dashnet.org/cookieclicker/"
+        style="border:none; width:100vw; height:100vh;">
+</iframe>
+
+<script>
+// === AUTO INJECT CUNLEASH ===
+function injectCUnleash() {
+    const frame = document.getElementById("gameframe").contentWindow;
+    const script = frame.document.createElement("script");
+    script.src = "https://cdn.jsdelivr.net/gh/Ancyker/Cookie-Clicker-Mods@main/CUnleash/CUnleash.js";
+    frame.document.head.appendChild(script);
+}
+
+// === AUTO LOAD SAVE ===
+function loadSave() {
+    const frame = document.getElementById("gameframe").contentWindow;
+
+    const saveData = `Mi4xMzF8fDE3NDg5MjYwNzg1MjU7MTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA7QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQ
